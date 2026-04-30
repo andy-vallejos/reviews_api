@@ -23,9 +23,12 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-r$ly^=sqsua4n__t6s7!cgs)sc97t6)r*a(n#*73z2n8)*l00f'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*']
+
+STATIC_URL = 'static/'
+STATIC_ROOT = 'staticfiles'
 
 
 # Application definition
