@@ -1,7 +1,7 @@
 asgiref==3.11.1
 astroid==4.0.4
 dill==0.4.1
-Django==6.0.4
+Django==6.0.6
 django-cors-headers==4.9.0
 djangorestframework==3.17.1
 gunicorn==25.3.0
